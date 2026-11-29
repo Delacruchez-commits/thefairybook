@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The book fairy tails</title>
+    <style>
+        .navbar {
+         width: 100%;
+         height: 50px;
+         display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        background-color: rgb(33, 5, 58);
+        
+        }
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'EB Garamond', Georgia, serif;
+    
+    
+}
+.menu {
+    display: flex;
+    gap: 30px;
+    margin: 0 20px;
+    color: white;
+    font-size: small;
+}
+.space {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 130px;
+    background-color: rgb(237, 243, 247);
+    gap: 320px;
+}
+.logo img {
+    width: 220px;
+}
+.languages {
+    border: 0px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color: rgb(5, 4, 4);
+    
+}
+.languages img{
+    margin: 10px;
+    border-radius: 20px;
+    width: 45px;
+    cursor: pointer;
+
+}
+.story {
+    width: 500px;
+    text-align: center;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+.story p {
+    margin: 10px;
+    font-size: 30px;
+}
+.container img {
+    
+    width: 520px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'EB Garamond', Georgia, serif;
+}
+
+.navbar {
+    width: 100%;
+    min-height: 50px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    background-color: rgb(33, 5, 58);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 0 20px;
+    color: white;
+    font-size: small;
+}
+
+.space {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 130px;
+    background-color: rgb(237, 243, 247);
+    gap: 50px;
+    padding: 15px 20px;
+}
+
+.logo img {
+    width: 220px;
+    max-width: 100%;
+}
+
+.languages {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: rgb(5, 4, 4);
+    flex-wrap: wrap;
+}
+
+.languages img {
+    margin: 5px;
+    border-radius: 20px;
+    width: 45px;
+    cursor: pointer;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 100px auto 0;
+}
+
+.container img {
+    width: 50%;
+    max-width: 520px;
+    height: auto;
+    object-fit: contain;
+}
+
+.story {
+    width: 50%;
+    text-align: center;
+}
+
+.story p {
+    margin: 10px;
+    font-size: 25px;
+    line-height: 1.6;
+}
+
+/* Tablet */
+@media screen and (max-width: 992px) {
+    .space {
+        gap: 20px;
+    }
+
+    .languages {
+        gap: 5px;
+    }
+
+    .languages img {
+        width: 35px;
+    }
+
+    .container {
+        gap: 25px;
+        margin-top: 70px;
+    }
+
+    .story p {
+        font-size: 21px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 15px;
+        margin: 0 10px;
+    }
+
+    .space {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 10px;
+    }
+
+    .logo img {
+        width: 170px;
+    }
+
+    .languages {
+        gap: 5px;
+    }
+
+    .languages img {
+        width: 30px;
+        margin: 3px;
+    }
+
+    .languages span {
+        font-size: 13px;
+    }
+
+    .container {
+        flex-direction: column;
+        width: 92%;
+        gap: 15px;
+        margin: 50px auto 0;
+    }
+
+    .container img {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .story {
+        width: 100%;
+    }
+
+    .story p {
+        font-size: 19px;
+        line-height: 1.5;
+        margin: 10px 5px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="menu">
+            <p>About us</p>
+            <p>Contact us</p>
+            <p>Support</p>
+            <button id="btn" onclick="login()" style="background-color: rgb(33, 5, 58); color: white; width: 50px;">Log In</button>
+        </div>
+    </div>
+    <div class="space">
+        <div class="logo">
+            <img src="logo.png" alt="">
+        </div>
+        <div class="languages">
+            <img src="https://cdn.prod.website-files.com/5a77a1d44323220001d792d2/5bf251afb7d3e9eb33695e6a_uk-v2.png" alt="">
+            <span>English</span>
+            <img src="https://cdn.prod.website-files.com/5a77a1d44323220001d792d2/5bf251ad6add22748e0e76bf_france-v2.png" alt="">
+            <span>French</span>
+            <img src="https://cdn.prod.website-files.com/5a77a1d44323220001d792d2/5bf251ad60911af78655d515_italy-v2.png" alt="">
+            <span>Italian</span>
+            <img src="https://cdn.prod.website-files.com/5a77a1d44323220001d792d2/5bf251af6add225de60e76c1_spain-v2.png" alt="">
+            <span>Spanish</span>
+            <img src="https://cdn.prod.website-files.com/5a77a1d44323220001d792d2/5bf251ad6add2223230e76c0_germany-v2.png" alt="">
+            <span>German</span>
+        </div>
+    </div>
+    <div class="container">
+        <img src="f1.png" alt="">
+    <div class="story">
+        
+        <p>Once upon a time, there was a kind woman who wanted a child.
+
+One day, she received a magic flower seed. She planted it in a pot and gave it water.
+
+Soon, a beautiful flower grew. Inside the flower was a tiny girl!
+
+The girl was very small, like a thumb. The woman named her Thumbelina.
+
+Thumbelina was beautiful, kind, and happy. She loved flowers, birds, and sunshine.</p>
+    </div>
+    
+</div>
+<div class="container">
+    <img src="f2.png" alt="">
+    <div class="story">
+        <p>One night, a big frog saw Thumbelina.
+
+"I want you to marry my son," said the frog.
+
+The frog took Thumbelina to a pond. She was very sad and wanted to go home.
+
+Luckily, some little fish saw her. They helped her escape by moving the lily pad away.
+
+Thumbelina was free!</p>
+    </div>
+</div>
+<div class="container">
+    <img src="f3.png" alt="">
+    <div class="story">
+        <p>Thumbelina traveled through the forest.
+
+She met a kind mouse who gave her food and a warm place to sleep.
+
+One cold day, she found a little bird on the ground. The bird was weak and needed help.
+
+Thumbelina cared for the bird until it became strong again.
+
+The bird was very thankful.</p>
+    </div>
+</div>
+<div class="container">
+    <img src="f4.png" alt="">
+    <div class="story">
+        <p>When spring came, the bird took Thumbelina to a beautiful garden.
+
+There, she met a tiny flower prince.
+
+He was kind and friendly. They became good friends and decided to stay together in the beautiful garden.
+
+Thumbelina received beautiful wings and could fly like a butterfly.
+
+She was finally happy!
+
+The End. 🌷</p>
+    </div>
+</div>
+</body>
+</html>
